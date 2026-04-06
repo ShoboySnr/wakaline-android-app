@@ -7,6 +7,8 @@ import {
   TouchableOpacity,
   StatusBar,
 } from 'react-native';
+import { FONTS, FONT_SIZES, FONT_WEIGHTS } from '../constants/typography';
+import { COLORS } from '../constants/colors';
 
 const HomeScreen = () => {
   return (
@@ -53,7 +55,7 @@ const HomeScreen = () => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#FFFFFF',
+    backgroundColor: COLORS.BACKGROUND.WHITE,
   },
   content: {
     flex: 1,
@@ -65,41 +67,45 @@ const styles = StyleSheet.create({
     marginBottom: 40,
   },
   title: {
-    fontSize: 36,
-    fontWeight: 'bold',
-    color: '#C1666B',
+    fontSize: FONT_SIZES.XXLARGE,
+    fontWeight: FONT_WEIGHTS.BOLD,
+    fontFamily: FONTS.FAMILY.PRIMARY,
+    color: COLORS.BRAND.ACCENT,
     marginBottom: 8,
   },
   subtitle: {
-    fontSize: 16,
-    color: '#2F3437',
-    fontWeight: '500',
+    fontSize: FONT_SIZES.MEDIUM,
+    fontFamily: FONTS.FAMILY.PRIMARY,
+    color: COLORS.BRAND.DARK,
+    fontWeight: FONT_WEIGHTS.MEDIUM,
   },
   welcomeSection: {
     alignItems: 'center',
     marginBottom: 60,
   },
   welcomeText: {
-    fontSize: 24,
-    fontWeight: '600',
-    color: '#2F3437',
+    fontSize: FONT_SIZES.XLARGE,
+    fontWeight: FONT_WEIGHTS.SEMIBOLD,
+    fontFamily: FONTS.FAMILY.PRIMARY,
+    color: COLORS.BRAND.DARK,
     marginBottom: 12,
   },
   descriptionText: {
-    fontSize: 16,
-    color: '#666666',
+    fontSize: FONT_SIZES.MEDIUM,
+    fontFamily: FONTS.FAMILY.PRIMARY,
+    color: COLORS.TEXT.SECONDARY,
     textAlign: 'center',
   },
   buttonContainer: {
     gap: 16,
   },
   primaryButton: {
-    backgroundColor: '#C1666B',
+    backgroundColor: COLORS.BRAND.ACCENT,
     paddingVertical: 16,
     paddingHorizontal: 32,
     borderRadius: 12,
     alignItems: 'center',
-    shadowColor: '#C1666B',
+    shadowColor: COLORS.BRAND.ACCENT,
     shadowOffset: {
       width: 0,
       height: 4,
@@ -109,23 +115,25 @@ const styles = StyleSheet.create({
     elevation: 5,
   },
   primaryButtonText: {
-    color: '#FFFFFF',
-    fontSize: 18,
-    fontWeight: '600',
+    color: COLORS.BACKGROUND.WHITE,
+    fontSize: FONT_SIZES.LARGE,
+    fontWeight: FONT_WEIGHTS.SEMIBOLD,
+    fontFamily: FONTS.FAMILY.PRIMARY,
   },
   secondaryButton: {
-    backgroundColor: '#FFFFFF',
+    backgroundColor: COLORS.BACKGROUND.WHITE,
     paddingVertical: 16,
     paddingHorizontal: 32,
     borderRadius: 12,
     alignItems: 'center',
     borderWidth: 2,
-    borderColor: '#C1666B',
+    borderColor: COLORS.BRAND.ACCENT,
   },
   secondaryButtonText: {
-    color: '#C1666B',
-    fontSize: 18,
-    fontWeight: '600',
+    color: COLORS.BRAND.ACCENT,
+    fontSize: FONT_SIZES.LARGE,
+    fontWeight: FONT_WEIGHTS.SEMIBOLD,
+    fontFamily: FONTS.FAMILY.PRIMARY,
   },
   footer: {
     marginTop: 'auto',
@@ -133,13 +141,15 @@ const styles = StyleSheet.create({
     paddingBottom: 20,
   },
   footerText: {
-    fontSize: 12,
-    color: '#999999',
+    fontSize: FONT_SIZES.SMALL,
+    fontFamily: FONTS.FAMILY.PRIMARY,
+    color: COLORS.TEXT.TERTIARY,
     marginBottom: 4,
   },
   versionText: {
     fontSize: 10,
-    color: '#CCCCCC',
+    fontFamily: FONTS.FAMILY.PRIMARY,
+    color: COLORS.TEXT.LIGHT,
   },
 });
 
